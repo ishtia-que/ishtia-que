@@ -9,12 +9,19 @@
 
 ### 🚀 About Me
 
-I am a Research Assistant at Elite Research Lab LLC in Dhaka, Bangladesh, where I support ongoing research through literature review, data collection and analysis, and documentation of findings. I hold a B.Sc. in Physics from Hajee Mohammad Danesh Science and Technology University (HSTU), Dinajpur, and I am currently pursuing an M.Sc. in Applied Statistics & Data Science at Jahangirnagar University. Alongside this, I work as a data scientist and AI developer, having spent recent years teaching physics, mathematics, and programming, and delivering freelance data-analysis work — most notably in healthcare revenue-cycle management.
+Data Analyst with a Physics background, currently applying analytical thinking to international client communication and solution delivery as Executive – Foreign Client at Betopia Group. My real focus is data: SQL, Python, and Power BI are where I do my best work.
 
-My research interests sit at the intersection of physics and AI: I am working to bridge physics-based reasoning with machine learning, deep learning, vision-language models, and multimodal AI more broadly. This direction has taken shape through applied work — building an LLM- and RAG-based pipeline to analyze labor-market trends from Bangladeshi job boards (BDJobs, Chakri), and a data-quality investigation across two healthcare EHR datasets that traced discrepancies to non-standard billing codes and a system synchronization failure. I am now deepening my foundation in deep learning to move from applied data science toward more physics-informed AI research.
+Most recently, I led an independent healthcare revenue-cycle (RCM) analysis — auditing 25,956 EHR records to uncover 282 missing encounters and 108 duplicate imports, tracing the root cause to schema rejections and system sync failures, and presenting the findings through a live Retool dashboard. That's the kind of problem I enjoy most: messy real-world data, a business question underneath it, and a clear answer at the end.
 
-I am seeking PhD positions in [target field — e.g., Physics-Informed Machine Learning / Computational Physics and AI / AI for Science] starting [target term, e.g., Fall 2027], where I can build on a physics foundation to work on problems connecting physical modeling with data-driven methods. I am particularly drawn to groups working on [specific focus — scientific machine learning, physics-informed neural networks, multimodal foundation models], and I would welcome the chance to bring both that background and hands-on applied AI experience to a research group.
+Toolkit: SQL (window functions, CTEs, query optimization), Python (Pandas, NumPy, Matplotlib, Seaborn, Plotly), Power BI, Power Query, and enough web-scraping experience (Playwright, BeautifulSoup) to build my own datasets when one doesn't already exist.
 
+Before data, there was physics. I studied Physics (Honours) at Hajee Mohammad Danesh Science and Technology University, served as Vice President of the HSTU Physics Club, and was the HSTU Hack Quest champion. I'm currently pursuing an M.Sc. in Applied Statistics and Data Science at Jahangirnagar University, deepening my footing in Machine Learning,  Statistics, Data Mining and— with an eye on becoming a data scientist.
+
+Teaching has run alongside all of it: I've spent more than five years tutoring Math and Physics to students from Class 10 to 12, and it's shaped how I explain things — a habit that carries straight into how I present data to non-technical stakeholders.
+
+Open to Data Analyst opportunities, remote or based in Dhaka.
+
+Outside of work, I fly kites and drones every chance I get — turns out both are just physics with
 ---
 
 ### 🛠️ Tech Stack & Tools
